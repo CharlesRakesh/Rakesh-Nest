@@ -384,7 +384,7 @@ const Home = () => {
                   </div>
                   <div className="product-content-wrap">
                     <div className="deals-countdown-wrap">
-                      <Countdown targetDate="2026-08-30T23:59:59" />
+                      <Countdown targetDate="2027-08-30T23:59:59" />
                     </div>
                     <div className="deals-content">
                       <h2><a href="shop-product-right.html">Seeds of Change Organic Quinoa, Brown, &amp; Red Rice</a></h2>
@@ -421,7 +421,7 @@ const Home = () => {
                   </div>
                   <div className="product-content-wrap">
                     <div className="deals-countdown-wrap">
-                      <Countdown targetDate="2026-08-10T20:59:59" />
+                      <Countdown targetDate="2027-08-10T20:59:59" />
                     </div>
                     <div className="deals-content">
                       <h2><a href="shop-product-right.html">Perdue Simply Smart Organics Gluten Free</a></h2>
@@ -458,7 +458,7 @@ const Home = () => {
                   </div>
                   <div className="product-content-wrap">
                     <div className="deals-countdown-wrap">
-                      <Countdown targetDate="2026-07-15T20:59:59" />
+                      <Countdown targetDate="2027-07-15T20:59:59" />
                     </div>
                     <div className="deals-content">
                       <h2><a href="shop-product-right.html">Signature Wood-Fired Mushroom and Caramelized</a></h2>

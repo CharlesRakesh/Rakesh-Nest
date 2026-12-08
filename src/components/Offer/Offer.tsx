@@ -41,7 +41,7 @@ const Offer = () => {
                                 </div>
                                 <div className="deal-bottom">
                                     <p className="mb-20">Hurry Up! Offer End In:</p>
-                                    <Countdown targetDate="2026-08-20T23:59:59" />
+                                    <Countdown targetDate="2027-08-20T23:59:59" />
                                     <div className="product-detail-rating">
                                         <div className="product-rate-cover text-end">
                                             <div className="product-rate d-inline-block">
