@@ -4,7 +4,7 @@ import SectionComment from "../../components/SectionComment/SectionComment";
 import { useAppSelector } from "../../store/hooks";
 import {
     selectCartItems,
-    selectCartItemCount,
+    // selectCartItemCount,
     selectItemTotal,
     selectDeliveryFee,
     selectHandlingFee,
@@ -20,7 +20,7 @@ const Checkout = () => {
     // decreaseQuantity/setQuantity/removeItem dispatched on the Cart page updates
     // this component automatically because useSelector subscribes to the store.
     const cartItems = useAppSelector(selectCartItems);
-    const itemCount = useAppSelector(selectCartItemCount);
+    // const itemCount = useAppSelector(selectCartItemCount);
     const itemTotal = useAppSelector(selectItemTotal);
     const deliveryFee = useAppSelector(selectDeliveryFee);
     const handlingFee = useAppSelector(selectHandlingFee);
